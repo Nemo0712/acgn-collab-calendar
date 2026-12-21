@@ -1,5 +1,9 @@
 # 二次元联名日历
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Nemo0712/acgn-collab-calendar)](https://github.com/Nemo0712/acgn-collab-calendar/releases)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
+
 一个用 Python 做的桌面应用，自动搜集二次元品牌联名活动，支持多维筛选、加入日历和提醒。界面采用 **MIUI9 风格**（扁平、克制、纯色标题栏 + 细分割线 + MIUI 橙强调色），支持 **浅色 / 深色双主题**。
 
 ![浅色主题 · 活动资讯](assets/screenshots/light_events.png)
@@ -24,6 +28,10 @@
 - **双主题**：MIUI9 风格浅色 / 深色模式，一键切换并自动记住选择
 - **主题色可选**：8 种预设主题色 + 自定义颜色（HSV 拾色板 / 色相滑块 / RGB / HEX），全界面强调色实时联动
 - **系统托盘**：关闭窗口最小化到托盘，后台持续提醒
+
+## 📥 下载安装包
+
+Windows 用户可直接从 [Releases](https://github.com/Nemo0712/acgn-collab-calendar/releases/latest) 下载 `ACGN-Collab-Calendar-v1.0.0-Setup.exe`，双击安装即可（当前用户安装，无需管理员权限）。
 
 ## 🚀 启动
 
