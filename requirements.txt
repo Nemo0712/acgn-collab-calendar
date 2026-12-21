@@ -1,0 +1,28 @@
+# 二次元联名日历 - 依赖清单
+# GUI
+PySide6>=6.6.0
+
+# HTTP 请求
+httpx>=0.27.0
+
+# HTML 解析
+parsel>=1.9.0
+beautifulsoup4>=4.12.0
+
+# 数据校验
+pydantic>=2.6.0
+
+# 日期解析
+python-dateutil>=2.9.0
+
+# 模糊匹配（去重）
+rapidfuzz>=3.6.0
+
+# Windows 桌面通知
+winotify>=1.1.0; sys_platform == "win32"
+
+# Windows 系统日历（WinRT AppointmentStore）
+winrt-runtime>=4.0.0; sys_platform == "win32"
+winrt-Windows.Foundation>=4.0.0; sys_platform == "win32"
+winrt-Windows.Foundation.Collections>=4.0.0; sys_platform == "win32"
+winrt-Windows.ApplicationModel.Appointments>=4.0.0; sys_platform == "win32"

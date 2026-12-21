@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物
+build*/
+dist*/
+installer_output/
+*.log
+
+# 本地数据与截图
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# 项目内部文件
+.workbuddy/
+*.miora
+
+# 上游参考源码（不随本仓库分发）
+_upstream/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
