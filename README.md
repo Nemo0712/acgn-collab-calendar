@@ -157,6 +157,14 @@ iscc installer.iss
 
 生成的安装包在 `installer_output/二次元联名日历-v1.0.0-安装包.exe`（当前用户安装，无需管理员权限）。安装包内附带 `THIRD_PARTY_NOTICES.md` 与说明文档。首次运行 Windows 可能提示「未知发布者」，选择「更多信息 → 仍要运行」即可。
 
+## 🤖 开发说明（AI 辅助声明）
+
+本项目是一个 **vibe coding** 实践：全部代码由 AI 编程助手根据自然语言需求生成，作者负责提出需求、选择方案、测试验证与发布维护，并未逐行手写代码。
+
+- 代码按「现状」提供，不附带任何明示或暗示的担保，详见 [LICENSE](LICENSE)
+- 未经过专业安全审计，生产或商业使用前请自行审查
+- 数据抓取与活动信息仅用于个人学习与信息聚合，版权归原权利人所有
+
 ## 📄 许可证
 
 本项目基于 [MIT License](LICENSE) 开源。第三方组件与数据来源声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
