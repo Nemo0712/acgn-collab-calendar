@@ -1,4 +1,4 @@
-"""活动列表组件：MIUI 列表项风格卡片，颜色全部由主题 QSS 驱动。"""
+"""活动列表组件：扁平列表项风格卡片，颜色全部由主题 QSS 驱动。"""
 from __future__ import annotations
 
 from PySide6.QtCore import Qt, Signal
@@ -51,7 +51,7 @@ class EventCard(QWidget):
         top.addWidget(fav_btn)
         root.addLayout(top)
 
-        # 第二行：日期 + 城市（MIUI 风格：去掉 emoji，用中点分隔）
+        # 第二行：日期 + 城市（紧凑风格：去掉 emoji，用中点分隔）
         meta = QLabel()
         city_txt = f" · {ev.city}" if ev.city else ""
         meta.setText(f"{ev.date_label}{city_txt}")

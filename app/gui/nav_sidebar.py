@@ -1,4 +1,4 @@
-"""左侧导航栏：A 活动资讯 / B 活动日历 / C 自选日历（MIUI 列表风格）。"""
+"""左侧导航栏：A 活动资讯 / B 活动日历 / C 自选日历（扁平列表风格）。"""
 from __future__ import annotations
 
 from PySide6.QtCore import Qt, Signal

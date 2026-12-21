@@ -4,7 +4,7 @@
 [![Release](https://img.shields.io/github/v/release/Nemo0712/acgn-collab-calendar)](https://github.com/Nemo0712/acgn-collab-calendar/releases)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
 
-一个用 Python 做的桌面应用，自动搜集二次元品牌联名活动，支持多维筛选、加入日历和提醒。界面采用 **MIUI9 风格**（扁平、克制、纯色标题栏 + 细分割线 + MIUI 橙强调色），支持 **浅色 / 深色双主题**。
+一个用 Python 做的桌面应用，自动搜集二次元品牌联名活动，支持多维筛选、加入日历和提醒。界面采用**扁平简约风格**（纯色标题栏 + 细分割线 + 活力橙强调色），支持 **浅色 / 深色双主题**。
 
 ![浅色主题 · 活动资讯](assets/screenshots/light_events.png)
 ![深色主题 · 自选日历](assets/screenshots/dark_my_calendar.png)
@@ -25,7 +25,7 @@
 - **灵活提醒**：对 C 板块活动设置提醒（提前1小时~7天），Windows 桌面通知 + 应用内提醒中心
 - **系统日历同步**：一键把 C 板块收藏活动导入 Windows 日历，支持取消导入；三重防护确保绝不误删原有日程
 - **.ics 导出**：导出标准日历文件，可导入任意日历应用（手机/Outlook/Google）
-- **双主题**：MIUI9 风格浅色 / 深色模式，一键切换并自动记住选择
+- **双主题**：浅色 / 深色模式，一键切换并自动记住选择
 - **主题色可选**：8 种预设主题色 + 自定义颜色（HSV 拾色板 / 色相滑块 / RGB / HEX），全界面强调色实时联动
 - **系统托盘**：关闭窗口最小化到托盘，后台持续提醒
 
@@ -83,7 +83,7 @@ ACGNcollaboration_calendar/
 │   │   ├── filter_panel.py     # 筛选面板
 │   │   ├── event_list.py       # 活动列表
 │   │   ├── detail_dialog.py    # 详情/编辑
-│   │   └── theme.py            # MIUI9 双主题（调色板 + QSS 生成 + 持久化）
+│   │   └── theme.py            # 双主题（调色板 + QSS 生成 + 持久化）
 │   └── reminder/
 │       └── notifier.py         # 提醒引擎
 ├── data/
@@ -112,10 +112,10 @@ ACGNcollaboration_calendar/
 
 ## 🎨 主题系统
 
-界面为 MIUI9 风格：纯色标题栏、1px 细分割线、4px 小圆角、紧凑字号、MIUI 橙（`#FF6900`）强调色，无渐变与 emoji 堆砌。
+界面为扁平简约风格：纯色标题栏、1px 细分割线、4px 小圆角、紧凑字号、活力橙（`#FF6900`）强调色，无渐变与 emoji 堆砌。
 
 - **浅色 / 深色双主题**：右上角按钮或托盘菜单一键切换，选择通过 QSettings 持久化，下次启动自动沿用
-- **8 种预设主题色**：MIUI 橙（默认）/ 极客蓝 / 樱花粉 / 薄荷绿 / 紫罗兰 / 中国红 / 青柠绿 / 石墨灰
+- **8 种预设主题色**：活力橙（默认）/ 极客蓝 / 樱花粉 / 薄荷绿 / 紫罗兰 / 中国红 / 青柠绿 / 石墨灰
 - **自定义主题色**：右上角「主题色」按钮打开选择器，含 HSV 拾色板、色相滑块、RGB / HEX 输入和实时预览，类似 Windows「个性化 > 颜色」
 - **HSV 派生算法**：所有强调色（悬停、浅底、边框、星标、日历圆点、地域标签）由主题色按 HSV 实时派生，浅色 / 深色各自调整亮度保证可读；地域语义色（线上蓝 / 线下绿）保持稳定
 - **颜色集中管理**：中性色定义在 `app/gui/theme.py` 的 `_NEUTRAL_LIGHT` / `_NEUTRAL_DARK`，强调色由 `derive_accent_colors()` 生成，QSS 由模板生成

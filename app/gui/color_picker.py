@@ -1,6 +1,6 @@
 """自定义主题色选择器：HSV 拾色板 + 色相滑块 + RGB/HEX 输入 + 预设色块。
 
-不依赖系统原生 QColorDialog，以贴合 MIUI9 深色设置界面的观感。
+不依赖系统原生 QColorDialog，以贴合扁平深色设置界面的观感。
 """
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""生成应用图标（MIUI9 扁平风格）。
+"""生成应用图标（扁平风格）。
 
 用 QPainter 绘制矢量感图形，导出多尺寸 PNG，再组装成 PNG 压缩的 ICO。
 小尺寸自动简化细节，保证 16x16 / 32x32 下依然可辨识。
@@ -20,7 +20,7 @@ SETUP_ICON = ROOT / "assets" / "setup_icon.ico"  # 传统 BMP 格式，供 Inno 
 PREVIEW = ROOT / "assets" / "app_preview.png"
 SIZES = [16, 24, 32, 48, 64, 128, 256]
 
-ACCENT = "#FF6900"       # MIUI 橙主色
+ACCENT = "#FF6900"       # 主色（活力橙）
 HEADER = "#FF8F42"       # 日历页眉（略浅）
 PAGE = "#FFFFFF"         # 日历页
 CELL = "#FFE2C7"         # 日期格

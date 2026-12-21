@@ -1,4 +1,4 @@
-"""MIUI9 风格主题系统：扁平、克制、双模式 + 可切换主题色。
+"""扁平简约主题系统：扁平、克制、双模式 + 可切换主题色。
 
 设计取向（相对旧版"AI 味"的区别）：
 - 去掉粉紫渐变、大圆角、毛玻璃、emoji 堆砌
@@ -22,7 +22,7 @@ DEFAULT_ACCENT = "#FF6900"
 
 # 预设主题色（名称, 色值）—— 参考 Windows 设置「个性化 > 颜色」的色块网格
 ACCENT_PRESETS: list[tuple[str, str]] = [
-    ("MIUI 橙", "#FF6900"),
+    ("活力橙", "#FF6900"),
     ("极客蓝", "#2962FF"),
     ("樱花粉", "#EC407A"),
     ("薄荷绿", "#00BFA5"),
@@ -176,7 +176,7 @@ def region_code(region: str) -> str:
     }.get(region, "other")
 
 _QSS_TEMPLATE = Template(r"""
-/* ============ 全局（MIUI9：扁平、紧凑、无渐变） ============ */
+/* ============ 全局（扁平、紧凑、无渐变） ============ */
 QWidget {
     font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
     font-size: 12px;
@@ -269,7 +269,7 @@ QComboBox QAbstractItemView {
     selection-color: ${accent};
 }
 
-/* ============ 按钮：MIUI 扁平 ============ */
+/* ============ 按钮：扁平 ============ */
 QPushButton {
     background-color: ${surface};
     border: 1px solid ${border};
@@ -335,7 +335,7 @@ QPushButton:disabled { color: ${text_tertiary}; background-color: ${surface_alt}
     padding: 0 3px;
 }
 
-/* ============ 列表与活动卡片（MIUI 列表项风格） ============ */
+/* ============ 列表与活动卡片（扁平列表项风格） ============ */
 QListWidget, QListView {
     background-color: ${surface};
     border: 1px solid ${border};
@@ -366,7 +366,7 @@ QListWidget::item:selected { background-color: ${selected_bg}; }
     font-size: 10px;
 }
 
-/* ============ 滚动条（MIUI 细条） ============ */
+/* ============ 滚动条（细条） ============ */
 QScrollBar:vertical { border: none; background: transparent; width: 6px; margin: 0; }
 QScrollBar::handle:vertical { background-color: ${scroll_handle}; border-radius: 3px; min-height: 20px; }
 QScrollBar::handle:vertical:hover { background-color: ${scroll_hover}; }
@@ -402,7 +402,7 @@ QStatusBar QLabel { padding: 2px 8px; font-size: 11px; }
 #emptyState { font-size: 12px; color: ${text_tertiary}; padding: 30px; }
 #remindItem { background: ${surface_alt}; border-radius: 2px; }
 
-/* ============ 左侧导航（MIUI 设置列表风格） ============ */
+/* ============ 左侧导航（设置列表风格） ============ */
 #navSidebar { background-color: ${surface}; border-right: 1px solid ${divider}; }
 #navBtn {
     text-align: left;

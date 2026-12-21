@@ -442,7 +442,7 @@ class MainWindow(QMainWindow):
         self.tray.show()
 
     def _update_tray_icon(self):
-        """托盘图标跟随主题重绘（MIUI 风格：纯色底 + 简洁字形）。"""
+        """托盘图标跟随主题重绘（扁平风格：纯色底 + 简洁字形）。"""
         if not hasattr(self, "tray"):
             return
         try:
