@@ -1,6 +1,6 @@
 # 二次元联名日历
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Nemo0712/acgn-collab-calendar)](https://github.com/Nemo0712/acgn-collab-calendar/releases)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
 
@@ -167,4 +167,4 @@ iscc installer.iss
 
 ## 📄 许可证
 
-本项目基于 [MIT License](LICENSE) 开源。第三方组件与数据来源声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+本项目基于 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 开源。第三方组件与数据来源声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
